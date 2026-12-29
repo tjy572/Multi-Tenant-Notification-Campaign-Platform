@@ -1,0 +1,101 @@
+name: Backend CI Pipeline
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build-test-docker:
+
+    runs-on: ubuntu-latest
+
+    timeout-minutes: 30
+
+    env:
+      DB_PASSWORD: ci-test-password
+
+    services:
+      postgres:
+        image: postgres:18
+
+        env:
+          POSTGRES_DB: notification_platform_test
+          POSTGRES_USER: postgres
+          POSTGRES_PASSWORD: ci-test-password
+
+        ports:
+          - 5432:5432
+
+        options: >-
+          --health-cmd="pg_isready -U postgres -d notification_platform_test"
+          --health-interval=10s
+          --health-timeout=5s
+          --health-retries=5
+
+    steps:
+
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Java 21
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+          cache: maven
+
+      - name: Make Maven Wrapper executable
+        run: chmod +x mvnw
+
+      - name: Build application
+        run: ./mvnw -B clean package -DskipTests
+
+      - name: Run automated tests
+        run: ./mvnw -B test
+
+      - name: Lint Java source code
+        run: >
+          ./mvnw -B
+          org.apache.maven.plugins:maven-checkstyle-plugin:3.6.0:check
+          -Dcheckstyle.config.location=checkstyle.xml
+          -Dcheckstyle.includeTestSourceDirectory=true
+
+      - name: Validate Docker Compose
+        run: docker compose config --quiet
+
+      - name: Build Docker image
+        run: docker compose build
+
+      - name: Start Docker containers
+        run: docker compose up -d --no-build
+
+      - name: Smoke test
+        run: |
+          for i in $(seq 1 60); do
+            if curl -fsS http://localhost:8081/actuator/health | grep -q '"status":"UP"'; then
+              echo "Application is healthy"
+              curl -fsS \
+                -H "X-Tenant-Id: 11111111-1111-1111-1111-111111111111" \
+                http://localhost:8081/campaigns
+              exit 0
+            fi
+
+            sleep 2
+          done
+
+          echo "Smoke test failed"
+          exit 1
+
+      - name: Display Docker logs on failure
+        if: failure()
+        run: docker compose logs
+
+      - name: Stop Docker containers
+        if: always()
+        run: docker compose down -v
