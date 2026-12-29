@@ -107,8 +107,8 @@ The Maven Wrapper is included in the repository. A separate Maven installation i
 ### Step 1: Clone the repository
 
 ```bash
-git clone <repository-url>
-cd multi-tenant-notification-platform
+git clone https://github.com/tjy572/Multi-Tenant-Notification-Campaign-Platform.git
+cd Multi-Tenant-Notification-Campaign-Platform
 ```
 
 ### Step 2: Create the PostgreSQL databases
@@ -591,22 +591,89 @@ Potential production improvements include:
 - Distributed tracing and correlation IDs
 - Centralised monitoring and alerting
 - Load testing and horizontal scaling
-- Docker-based deployment and CI/CD
+- Production deployment automation and continuous delivery
 
 ## 16. AI Assistance Disclosure
 
-OpenAI ChatGPT was used during development to assist with architecture planning, code generation, implementation guidance, debugging, automated test design and documentation.
+OpenAI ChatGPT was used during development to assist with architecture planning, implementation guidance, debugging, automated test design and documentation.
 
 The implementation was developed incrementally and verified locally through application execution, REST API testing, PostgreSQL queries and automated tests.
 
 AI-assisted suggestions were evaluated and adjusted during implementation.
 
-## 17. Author
+## 17. Docker and Continuous Integration
+
+The application supports containerized deployment using Docker and Docker Compose. A multi-stage Dockerfile separates the Java 21 build environment from the runtime environment.
+
+### Running with Docker
+
+Prerequisites:
+- Docker
+- Docker Compose
+
+For Windows Command Prompt, configure the database password:
+
+```cmd
+set "DB_PASSWORD=your_database_password"
+```
+
+For Linux or macOS:
+
+```bash
+export DB_PASSWORD='your_database_password'
+```
+
+Start the application and PostgreSQL containers:
+
+```bash
+docker compose up --build -d
+```
+
+Application URL: http://localhost:8081
+
+Health check: http://localhost:8081/actuator/health
+
+Stop the containers while preserving database data:
+
+```bash
+docker compose down
+```
+
+### GitHub Actions CI Pipeline
+
+The automated CI pipeline includes:
+
+- Java 21 application build
+- Automated unit and integration testing
+- Checkstyle source code validation
+- Docker Compose configuration validation
+- Multi-stage Docker image build
+- Container startup
+- Application health and API smoke testing
+- Automatic container cleanup
+
+The complete pipeline successfully passed on 29 December 2026 in approximately 2 minutes and 2 seconds. Docker execution was verified using a GitHub-hosted runner rather than a local Docker installation.
+
+## 18. Performance Benchmark
+
+The platform was benchmarked locally using synthetic recipients and simulated notification providers.
+
+| Recipients | Successful | Failed | End-to-End Duration | Success Rate |
+|---:|---:|---:|---:|---:|
+| 100 | 100 | 0 | 100.765s | 100% |
+| 250 | 250 | 0 | 273.469s | 100% |
+| 1,000 | 995 | 5 | 869.516s | 99.5% |
+
+Overall, 1,345 out of 1,350 notifications were successfully processed, achieving a combined success rate of 99.63%.
+
+Benchmark scripts are available in the `scripts/` directory, and the original benchmark results are stored in `benchmark-results/`.
+
+These results demonstrate the behaviour of the current application under local simulated workloads. They do not represent verified production capacity for two million recipients or ten million daily notifications.
+
+## 19. Author
 
 Teo Jia Yao
-
 Bachelor of Software Engineering (Honours)
-
 Tunku Abdul Rahman University of Management and Technology (TAR UMT)
-
 Developed for the Appfuxion Technical Assessment.
+

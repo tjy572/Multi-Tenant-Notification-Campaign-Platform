@@ -163,7 +163,7 @@ There are no custom throughput dashboards, distributed correlation IDs, tracing 
 
 ## 7. Verification and test evidence
 
-The latest supplied local full-suite run finished on 29 December 2026 at 19:47:50 MYT in 17.815 seconds with BUILD SUCCESS. Review of the six archived Surefire XML and text reports in demo.zip independently confirms the reported counts below. The uploaded reports show all 54 tests passed, with zero failures, errors or skipped tests. This is verification of saved execution evidence, not a fresh test run in the review environment.
+The latest supplied local full-suite run finished on 29 December 2026 at 22:37:14 MYT in 16.166 seconds with BUILD SUCCESS. Review of the six archived Surefire XML and text reports in demo.zip independently confirms the reported counts below. The uploaded reports show all 54 tests passed, with zero failures, errors or skipped tests. This is verification of saved execution evidence, not a fresh test run in the review environment.
 
 | Test class | Passed | Coverage demonstrated |
 |---|---:|---|
@@ -195,18 +195,32 @@ The following items are intentionally separated from implemented features. The p
 | P1 | Timestamp claim guard and incomplete crash/concurrency tests | Lease token and renewal, fencing at dispatch, provider idempotency, reconciliation and concurrent/fault-injection tests |
 | P1 | Large import transaction; repeated queries; no request-level deduplication | Durable asynchronous staged import, bulk writes, API idempotency key, pagination and incremental aggregates |
 | P2 | Single-instance scheduling and shared database | Bounded worker pools, tenant fairness, broker/outbox, HA database, partitioning, backup/restore and failover drills |
-| P2 | Missing production telemetry and repeatable delivery pipeline | SLOs, monitoring/tracing, Testcontainers, automated CI, Docker, smoke tests and dependency scanning |
+| P2 | Limited production telemetry and deployment automation | SLOs, distributed monitoring and tracing, Testcontainers, dependency scanning and production CD |
 
 Part 4 now includes the batch-worker implementation, basic back-pressure, the documented rate-limiting strategy, bottleneck analysis and a reproducible benchmark script with three local results. Validation remains limited to single-instance, single-tenant, sequential synthetic EMAIL campaigns of up to 1,000 recipients. Further work should repeat trials under controlled conditions, test concurrent tenants and channels, measure peak heap, database writes, queue age, per-job latency, duplicate receipts and rolling-minute admitted attempts, and exercise injected failures, worker restarts and sustained overload. Test two-million-recipient ingestion and dispatch separately after introducing bounded staged ingestion and obtaining adequate approved provider capacity. Do not disable quota protection to claim higher throughput.
 
-For Part 5, the next deliverable may be a separate system design document covering the proposed ten-million-per-day architecture, data retention and operational/security controls. No claim is made that this capacity or proposed production components exist in the current implementation.
+Part 5 is documented in the accompanying System Design document, covering the proposed architecture for ten million notifications per day, concurrent tenant workloads, reliability, database scaling, partitioning, retention, observability and security. These proposals represent future production improvements rather than currently implemented distributed infrastructure.
 
 ## 9. AI assistance disclosure
 
-OpenAI ChatGPT was used substantially during development for architecture planning, implementation guidance and code generation, debugging, automated test design and documentation. AI assistance included suggestions for database schema/migrations, campaign and CSV workflows, provider simulation, rate limiting, worker claim/recovery, retries, compliance rules and test cases. Suggestions were incorporated incrementally while the candidate ran the application, inspected build feedback, tested REST endpoints, checked PostgreSQL data and ran automated tests locally. ChatGPT also generated the Python benchmark scripts and helped interpret results. The candidate ran the benchmarks locally and supplied the original JSON outputs. This Engineering Notes document was drafted and revised with ChatGPT assistance using the source, archived test reports and benchmark evidence.
+OpenAI ChatGPT was used substantially during development for architecture planning, implementation guidance, debugging, automated test design and documentation. AI assistance included suggestions for database schema/migrations, campaign and CSV workflows, provider simulation, rate limiting, worker claim/recovery, retries, compliance rules and test cases. Suggestions were incorporated incrementally while the candidate ran the application, inspected build feedback, tested REST endpoints, checked PostgreSQL data and ran automated tests locally. ChatGPT also generated the Python benchmark scripts and helped interpret results. The candidate ran the benchmarks locally and supplied the original JSON outputs. This Engineering Notes document was drafted and revised with ChatGPT assistance using the source, archived test reports and benchmark evidence.
 
 This disclosure covers both AI-assisted code generation and documentation; it does not represent every line as independently written. I take responsibility for reviewing the submitted implementation and explaining its design, trade-offs and test evidence during the interview.
 
 ## 10. Evidence and submission checks
 
 This review used demo.zip and the updated demo(1).zip (source, migrations, configuration, sample CSVs and archived Surefire reports), the Appfuxion Take Home Assessment v1 brief, candidate-supplied local results, and three original benchmark JSON outputs. Java paths in the source anchors are relative to src/main/java/com/example/demo/ unless a resources path is specified. The updated archive has README.md and ENGINEERING_NOTES.md at the repository root. Replace the notes with this revision; include the two scripts and three benchmark result JSON files. Retain the Word version for review, and exclude target/ (already listed in .gitignore), local secrets and unnecessary generated CSV files from the public repository. The live GitHub repository has not been reverified. Keep the documented limits and test evidence consistent with the final source revision.
+
+## DevOps and Continuous Integration Verification
+
+The project implements a production-style delivery workflow using Docker, Docker Compose and GitHub Actions.
+
+Docker Compose manages the Spring Boot application and PostgreSQL services, including database readiness checks, persistent storage and environment-based database credentials.
+
+The CI pipeline successfully completed the application build, automated testing, basic Checkstyle linting, Docker image build, container startup and smoke testing in approximately 122 seconds.
+
+The application health endpoint and campaign retrieval API were successfully exercised in the smoke test.
+
+The initial Docker build failed because the Dockerfile was empty. After correcting the file, the complete pipeline passed. This demonstrates how continuous integration detects delivery configuration problems before deployment.
+
+Docker execution was verified on a GitHub-hosted runner. Local Docker execution, production deployment, distributed infrastructure and disaster recovery testing remain outside the verified implementation scope.
