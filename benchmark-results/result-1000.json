@@ -1,0 +1,1766 @@
+{
+  "started_utc": "2026-12-29T12:26:10.193849+00:00",
+  "campaign_id": "1e891cf7-7135-45e8-b0b4-d5d628692177",
+  "tenant_id": "11111111-1111-1111-1111-111111111111",
+  "channel": "EMAIL",
+  "expected_recipients": 1000,
+  "outcome": "finished",
+  "error": null,
+  "submission_seconds": 2.219,
+  "observation_seconds_after_acceptance": 867.297,
+  "observed_end_to_end_seconds": 869.516,
+  "final_campaign_status": "FAILED",
+  "final_statistics": {
+    "total": 1000,
+    "pending": 0,
+    "processing": 0,
+    "sent": 995,
+    "failed": 5,
+    "skipped": 0
+  },
+  "peak_observed_pending": 1000,
+  "observed_sent_per_minute_end_to_end": 68.66,
+  "samples": [
+    {
+      "seconds_after_acceptance": 0.0,
+      "status": "PENDING",
+      "total": 1000,
+      "pending": 1000,
+      "processing": 0,
+      "sent": 0,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 5.031,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 980,
+      "processing": 0,
+      "sent": 20,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 10.031,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 963,
+      "processing": 0,
+      "sent": 37,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 15.047,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 944,
+      "processing": 0,
+      "sent": 56,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 20.047,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 932,
+      "processing": 0,
+      "sent": 68,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 25.047,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 915,
+      "processing": 0,
+      "sent": 85,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 30.078,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 915,
+      "processing": 0,
+      "sent": 85,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 35.094,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 915,
+      "processing": 0,
+      "sent": 85,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 40.125,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 915,
+      "processing": 0,
+      "sent": 85,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 45.156,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 915,
+      "processing": 0,
+      "sent": 85,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 50.156,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 915,
+      "processing": 0,
+      "sent": 85,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 55.187,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 915,
+      "processing": 0,
+      "sent": 85,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 60.219,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 915,
+      "processing": 0,
+      "sent": 85,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 65.25,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 900,
+      "processing": 0,
+      "sent": 100,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 70.25,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 883,
+      "processing": 0,
+      "sent": 117,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 75.266,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 865,
+      "processing": 0,
+      "sent": 135,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 80.297,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 848,
+      "processing": 0,
+      "sent": 152,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 85.328,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 831,
+      "processing": 0,
+      "sent": 169,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 90.328,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 831,
+      "processing": 0,
+      "sent": 169,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 95.359,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 831,
+      "processing": 0,
+      "sent": 169,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 100.359,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 831,
+      "processing": 0,
+      "sent": 169,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 105.391,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 831,
+      "processing": 0,
+      "sent": 169,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 110.406,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 831,
+      "processing": 0,
+      "sent": 169,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 115.422,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 831,
+      "processing": 0,
+      "sent": 169,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 120.437,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 831,
+      "processing": 0,
+      "sent": 169,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 125.469,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 817,
+      "processing": 0,
+      "sent": 183,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 130.469,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 800,
+      "processing": 0,
+      "sent": 200,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 135.5,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 788,
+      "processing": 0,
+      "sent": 212,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 140.5,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 760,
+      "processing": 9,
+      "sent": 231,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 145.531,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 752,
+      "processing": 1,
+      "sent": 247,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 150.547,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 752,
+      "processing": 0,
+      "sent": 248,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 155.562,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 752,
+      "processing": 0,
+      "sent": 248,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 160.578,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 752,
+      "processing": 0,
+      "sent": 248,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 165.594,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 752,
+      "processing": 0,
+      "sent": 248,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 170.625,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 752,
+      "processing": 0,
+      "sent": 248,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 175.641,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 752,
+      "processing": 0,
+      "sent": 248,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 180.672,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 752,
+      "processing": 0,
+      "sent": 248,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 185.687,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 735,
+      "processing": 1,
+      "sent": 264,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 190.719,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 717,
+      "processing": 0,
+      "sent": 283,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 195.734,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 704,
+      "processing": 0,
+      "sent": 296,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 200.766,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 677,
+      "processing": 12,
+      "sent": 311,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 205.797,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 670,
+      "processing": 4,
+      "sent": 326,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 210.828,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 671,
+      "processing": 0,
+      "sent": 329,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 215.859,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 671,
+      "processing": 0,
+      "sent": 329,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 220.891,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 671,
+      "processing": 0,
+      "sent": 329,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 225.891,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 671,
+      "processing": 0,
+      "sent": 329,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 230.922,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 671,
+      "processing": 0,
+      "sent": 329,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 235.922,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 671,
+      "processing": 0,
+      "sent": 329,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 240.953,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 671,
+      "processing": 0,
+      "sent": 329,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 245.984,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 656,
+      "processing": 2,
+      "sent": 342,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 251.0,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 642,
+      "processing": 0,
+      "sent": 358,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 256.031,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 621,
+      "processing": 10,
+      "sent": 369,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 261.062,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 612,
+      "processing": 4,
+      "sent": 384,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 266.062,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 597,
+      "processing": 1,
+      "sent": 402,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 271.094,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 594,
+      "processing": 0,
+      "sent": 406,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 276.109,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 594,
+      "processing": 0,
+      "sent": 406,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 281.125,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 594,
+      "processing": 0,
+      "sent": 406,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 286.156,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 594,
+      "processing": 0,
+      "sent": 406,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 291.172,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 594,
+      "processing": 0,
+      "sent": 406,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 296.203,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 594,
+      "processing": 0,
+      "sent": 406,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 301.234,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 594,
+      "processing": 0,
+      "sent": 406,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 306.234,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 576,
+      "processing": 4,
+      "sent": 420,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 311.266,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 562,
+      "processing": 0,
+      "sent": 438,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 316.297,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 541,
+      "processing": 15,
+      "sent": 444,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 321.312,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 530,
+      "processing": 7,
+      "sent": 463,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 326.328,
+      "status": "PROCESSING",
+      "total": 1001,
+      "pending": 514,
+      "processing": 4,
+      "sent": 483,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 331.359,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 512,
+      "processing": 0,
+      "sent": 488,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 336.359,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 512,
+      "processing": 0,
+      "sent": 488,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 341.359,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 512,
+      "processing": 0,
+      "sent": 488,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 346.375,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 512,
+      "processing": 0,
+      "sent": 488,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 351.391,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 512,
+      "processing": 0,
+      "sent": 488,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 356.391,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 512,
+      "processing": 0,
+      "sent": 488,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 361.406,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 512,
+      "processing": 0,
+      "sent": 488,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 366.406,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 501,
+      "processing": 4,
+      "sent": 495,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 371.422,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 486,
+      "processing": 3,
+      "sent": 511,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 376.422,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 465,
+      "processing": 19,
+      "sent": 516,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 381.422,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 461,
+      "processing": 13,
+      "sent": 526,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 386.437,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 445,
+      "processing": 11,
+      "sent": 544,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 391.437,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 444,
+      "processing": 0,
+      "sent": 556,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 396.469,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 444,
+      "processing": 0,
+      "sent": 556,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 401.469,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 444,
+      "processing": 0,
+      "sent": 556,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 406.469,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 444,
+      "processing": 0,
+      "sent": 556,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 411.484,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 444,
+      "processing": 0,
+      "sent": 556,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 416.484,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 444,
+      "processing": 0,
+      "sent": 556,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 421.5,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 444,
+      "processing": 0,
+      "sent": 556,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 426.5,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 424,
+      "processing": 16,
+      "sent": 560,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 431.531,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 410,
+      "processing": 14,
+      "sent": 576,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 436.531,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 412,
+      "processing": 0,
+      "sent": 588,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 441.547,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 402,
+      "processing": 0,
+      "sent": 598,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 446.547,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 366,
+      "processing": 19,
+      "sent": 615,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 451.547,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 368,
+      "processing": 0,
+      "sent": 632,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 456.562,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 368,
+      "processing": 0,
+      "sent": 632,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 461.578,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 368,
+      "processing": 0,
+      "sent": 632,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 466.594,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 368,
+      "processing": 0,
+      "sent": 632,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 471.594,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 368,
+      "processing": 0,
+      "sent": 632,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 476.625,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 368,
+      "processing": 0,
+      "sent": 632,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 481.625,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 368,
+      "processing": 0,
+      "sent": 632,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 486.625,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 360,
+      "processing": 8,
+      "sent": 632,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 491.641,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 363,
+      "processing": 0,
+      "sent": 637,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 496.641,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 345,
+      "processing": 11,
+      "sent": 644,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 501.641,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 341,
+      "processing": 0,
+      "sent": 659,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 506.656,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 338,
+      "processing": 0,
+      "sent": 662,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 511.656,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 338,
+      "processing": 0,
+      "sent": 662,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 516.656,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 306,
+      "processing": 13,
+      "sent": 681,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 521.672,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 291,
+      "processing": 10,
+      "sent": 699,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 526.672,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 290,
+      "processing": 0,
+      "sent": 710,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 531.672,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 273,
+      "processing": 17,
+      "sent": 710,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 536.687,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 290,
+      "processing": 0,
+      "sent": 710,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 541.687,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 290,
+      "processing": 0,
+      "sent": 710,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 546.687,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 290,
+      "processing": 0,
+      "sent": 710,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 551.719,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 285,
+      "processing": 0,
+      "sent": 715,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 556.719,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 266,
+      "processing": 11,
+      "sent": 723,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 561.734,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 268,
+      "processing": 0,
+      "sent": 732,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 566.734,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 268,
+      "processing": 0,
+      "sent": 732,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 571.75,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 266,
+      "processing": 0,
+      "sent": 734,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 576.766,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 265,
+      "processing": 0,
+      "sent": 735,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 581.766,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 265,
+      "processing": 0,
+      "sent": 735,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 586.766,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 265,
+      "processing": 0,
+      "sent": 735,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 591.781,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 233,
+      "processing": 16,
+      "sent": 751,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 596.781,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 216,
+      "processing": 13,
+      "sent": 771,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 601.797,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 199,
+      "processing": 11,
+      "sent": 790,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 606.812,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 208,
+      "processing": 0,
+      "sent": 792,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 611.812,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 201,
+      "processing": 0,
+      "sent": 799,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 616.828,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 198,
+      "processing": 0,
+      "sent": 802,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 621.828,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 183,
+      "processing": 0,
+      "sent": 817,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 626.844,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 182,
+      "processing": 0,
+      "sent": 818,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 631.844,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 181,
+      "processing": 0,
+      "sent": 819,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 636.875,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 181,
+      "processing": 0,
+      "sent": 819,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 641.875,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 181,
+      "processing": 0,
+      "sent": 819,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 646.875,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 181,
+      "processing": 0,
+      "sent": 819,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 651.891,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 181,
+      "processing": 0,
+      "sent": 819,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 656.906,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 181,
+      "processing": 0,
+      "sent": 819,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 661.922,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 181,
+      "processing": 0,
+      "sent": 819,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 666.922,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 155,
+      "processing": 15,
+      "sent": 830,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 671.922,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 139,
+      "processing": 13,
+      "sent": 848,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 676.937,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 121,
+      "processing": 11,
+      "sent": 868,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 681.937,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 104,
+      "processing": 10,
+      "sent": 886,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 686.953,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 97,
+      "processing": 0,
+      "sent": 903,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 691.984,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 96,
+      "processing": 0,
+      "sent": 904,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 697.0,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 96,
+      "processing": 0,
+      "sent": 904,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 702.0,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 96,
+      "processing": 0,
+      "sent": 904,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 707.0,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 96,
+      "processing": 0,
+      "sent": 904,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 712.031,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 96,
+      "processing": 0,
+      "sent": 904,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 717.031,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 96,
+      "processing": 0,
+      "sent": 904,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 722.031,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 96,
+      "processing": 0,
+      "sent": 904,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 727.047,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 96,
+      "processing": 0,
+      "sent": 904,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 732.062,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 96,
+      "processing": 0,
+      "sent": 904,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 737.062,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 96,
+      "processing": 0,
+      "sent": 904,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 742.078,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 96,
+      "processing": 0,
+      "sent": 904,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 747.078,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 96,
+      "processing": 0,
+      "sent": 904,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 752.094,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 70,
+      "processing": 10,
+      "sent": 920,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 757.094,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 55,
+      "processing": 8,
+      "sent": 935,
+      "failed": 2,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 762.094,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 41,
+      "processing": 2,
+      "sent": 955,
+      "failed": 2,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 767.125,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 26,
+      "processing": 1,
+      "sent": 970,
+      "failed": 3,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 772.125,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 19,
+      "processing": 0,
+      "sent": 978,
+      "failed": 3,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 777.125,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 19,
+      "processing": 0,
+      "sent": 978,
+      "failed": 3,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 782.141,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 19,
+      "processing": 0,
+      "sent": 978,
+      "failed": 3,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 787.141,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 19,
+      "processing": 0,
+      "sent": 978,
+      "failed": 3,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 792.156,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 19,
+      "processing": 0,
+      "sent": 978,
+      "failed": 3,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 797.172,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 19,
+      "processing": 0,
+      "sent": 978,
+      "failed": 3,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 802.172,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 19,
+      "processing": 0,
+      "sent": 978,
+      "failed": 3,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 807.187,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 19,
+      "processing": 0,
+      "sent": 978,
+      "failed": 3,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 812.187,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 19,
+      "processing": 0,
+      "sent": 978,
+      "failed": 3,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 817.187,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 19,
+      "processing": 0,
+      "sent": 978,
+      "failed": 3,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 822.203,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 19,
+      "processing": 0,
+      "sent": 978,
+      "failed": 3,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 827.219,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 19,
+      "processing": 0,
+      "sent": 978,
+      "failed": 3,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 832.234,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 13,
+      "processing": 1,
+      "sent": 983,
+      "failed": 3,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 837.234,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 9,
+      "processing": 0,
+      "sent": 988,
+      "failed": 3,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 842.234,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 7,
+      "processing": 0,
+      "sent": 990,
+      "failed": 3,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 847.25,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 4,
+      "processing": 0,
+      "sent": 993,
+      "failed": 3,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 852.25,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 1,
+      "processing": 3,
+      "sent": 993,
+      "failed": 3,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 857.25,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 1,
+      "processing": 0,
+      "sent": 994,
+      "failed": 5,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 862.266,
+      "status": "PROCESSING",
+      "total": 1000,
+      "pending": 1,
+      "processing": 0,
+      "sent": 994,
+      "failed": 5,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 867.297,
+      "status": "FAILED",
+      "total": 1000,
+      "pending": 0,
+      "processing": 0,
+      "sent": 995,
+      "failed": 5,
+      "skipped": 0
+    }
+  ],
+  "notes": "Observed client-side timing; rate is successful jobs per elapsed minute, not provider attempts or rolling-window verification. Timeout/interruption does not cancel the campaign."
+}

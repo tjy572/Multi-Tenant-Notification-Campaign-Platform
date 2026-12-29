@@ -1,0 +1,4 @@
+recipientId,email,phone,timezone
+Q001,quiet1@example.com,+60123456791,Pacific/Honolulu
+Q002,quiet2@example.com,+60123456792,Pacific/Honolulu
+Q003,quiet3@example.com,+60123456793,Pacific/Honolulu

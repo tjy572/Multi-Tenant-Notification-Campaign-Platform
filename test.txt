@@ -1,0 +1,7 @@
+POST
+http://localhost:8080/campaigns 
+http://localhost:8080/campaigns/176c7040-20cf-4ab9-be3c-43a021d9d227/retry-failures
+
+GET
+http://localhost:8080/campaigns
+http://localhost:8080/campaigns/176c7040-20cf-4ab9-be3c-43a021d9d227

@@ -1,0 +1,576 @@
+{
+  "started_utc": "2026-12-29T12:19:26.483090+00:00",
+  "campaign_id": "9c80ef39-0d98-498d-8e3c-f2f24f412c15",
+  "tenant_id": "11111111-1111-1111-1111-111111111111",
+  "channel": "EMAIL",
+  "expected_recipients": 250,
+  "outcome": "finished",
+  "error": null,
+  "submission_seconds": 2.469,
+  "observation_seconds_after_acceptance": 271.0,
+  "observed_end_to_end_seconds": 273.469,
+  "final_campaign_status": "COMPLETED",
+  "final_statistics": {
+    "total": 250,
+    "pending": 0,
+    "processing": 0,
+    "sent": 250,
+    "failed": 0,
+    "skipped": 0
+  },
+  "peak_observed_pending": 250,
+  "observed_sent_per_minute_end_to_end": 54.85,
+  "samples": [
+    {
+      "seconds_after_acceptance": 0.016,
+      "status": "PENDING",
+      "total": 250,
+      "pending": 250,
+      "processing": 0,
+      "sent": 0,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 5.031,
+      "status": "PENDING",
+      "total": 250,
+      "pending": 230,
+      "processing": 11,
+      "sent": 9,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 10.063,
+      "status": "PROCESSING",
+      "total": 250,
+      "pending": 213,
+      "processing": 8,
+      "sent": 29,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 15.063,
+      "status": "PROCESSING",
+      "total": 250,
+      "pending": 198,
+      "processing": 6,
+      "sent": 46,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 20.078,
+      "status": "PROCESSING",
+      "total": 250,
+      "pending": 183,
+      "processing": 3,
+      "sent": 64,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 25.125,
+      "status": "PROCESSING",
+      "total": 250,
+      "pending": 170,
+      "processing": 0,
+      "sent": 80,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 30.125,
+      "status": "PROCESSING",
+      "total": 250,
+      "pending": 170,
+      "processing": 0,
+      "sent": 80,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 35.141,
+      "status": "PROCESSING",
+      "total": 250,
+      "pending": 170,
+      "processing": 0,
+      "sent": 80,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 40.156,
+      "status": "PROCESSING",
+      "total": 250,
+      "pending": 170,
+      "processing": 0,
+      "sent": 80,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 45.172,
+      "status": "PROCESSING",
+      "total": 250,
+      "pending": 170,
+      "processing": 0,
+      "sent": 80,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 50.203,
+      "status": "PROCESSING",
+      "total": 250,
+      "pending": 170,
+      "processing": 0,
+      "sent": 80,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 55.219,
+      "status": "PROCESSING",
+      "total": 250,
+      "pending": 170,
+      "processing": 0,
+      "sent": 80,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 60.25,
+      "status": "PROCESSING",
+      "total": 250,
+      "pending": 170,
+      "processing": 0,
+      "sent": 80,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 65.266,
+      "status": "PROCESSING",
+      "total": 250,
+      "pending": 170,
+      "processing": 0,
+      "sent": 80,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 70.266,
+      "status": "PROCESSING",
+      "total": 250,
+      "pending": 170,
+      "processing": 0,
+      "sent": 80,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 75.297,
+      "status": "PROCESSING",
+      "total": 250,
+      "pending": 170,
+      "processing": 0,
+      "sent": 80,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 80.328,
+      "status": "PROCESSING",
+      "total": 250,
+      "pending": 170,
+      "processing": 0,
+      "sent": 80,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 85.328,
+      "status": "PROCESSING",
+      "total": 250,
+      "pending": 170,
+      "processing": 0,
+      "sent": 80,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 90.344,
+      "status": "PROCESSING",
+      "total": 250,
+      "pending": 155,
+      "processing": 1,
+      "sent": 94,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 95.375,
+      "status": "PROCESSING",
+      "total": 250,
+      "pending": 140,
+      "processing": 0,
+      "sent": 110,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 100.406,
+      "status": "PROCESSING",
+      "total": 250,
+      "pending": 126,
+      "processing": 0,
+      "sent": 124,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 105.438,
+      "status": "PROCESSING",
+      "total": 250,
+      "pending": 109,
+      "processing": 0,
+      "sent": 141,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 110.438,
+      "status": "PROCESSING",
+      "total": 250,
+      "pending": 94,
+      "processing": 0,
+      "sent": 156,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 115.453,
+      "status": "PROCESSING",
+      "total": 250,
+      "pending": 94,
+      "processing": 0,
+      "sent": 156,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 120.469,
+      "status": "PROCESSING",
+      "total": 250,
+      "pending": 94,
+      "processing": 0,
+      "sent": 156,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 125.5,
+      "status": "PROCESSING",
+      "total": 250,
+      "pending": 94,
+      "processing": 0,
+      "sent": 156,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 130.516,
+      "status": "PROCESSING",
+      "total": 250,
+      "pending": 94,
+      "processing": 0,
+      "sent": 156,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 135.516,
+      "status": "PROCESSING",
+      "total": 250,
+      "pending": 94,
+      "processing": 0,
+      "sent": 156,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 140.531,
+      "status": "PROCESSING",
+      "total": 250,
+      "pending": 94,
+      "processing": 0,
+      "sent": 156,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 145.563,
+      "status": "PROCESSING",
+      "total": 250,
+      "pending": 94,
+      "processing": 0,
+      "sent": 156,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 150.594,
+      "status": "PROCESSING",
+      "total": 250,
+      "pending": 94,
+      "processing": 0,
+      "sent": 156,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 155.594,
+      "status": "PROCESSING",
+      "total": 250,
+      "pending": 94,
+      "processing": 0,
+      "sent": 156,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 160.625,
+      "status": "PROCESSING",
+      "total": 250,
+      "pending": 94,
+      "processing": 0,
+      "sent": 156,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 165.625,
+      "status": "PROCESSING",
+      "total": 250,
+      "pending": 94,
+      "processing": 0,
+      "sent": 156,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 170.641,
+      "status": "PROCESSING",
+      "total": 250,
+      "pending": 94,
+      "processing": 0,
+      "sent": 156,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 175.672,
+      "status": "PROCESSING",
+      "total": 250,
+      "pending": 75,
+      "processing": 0,
+      "sent": 175,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 180.688,
+      "status": "PROCESSING",
+      "total": 250,
+      "pending": 64,
+      "processing": 0,
+      "sent": 186,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 185.703,
+      "status": "PROCESSING",
+      "total": 250,
+      "pending": 50,
+      "processing": 0,
+      "sent": 200,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 190.719,
+      "status": "PROCESSING",
+      "total": 250,
+      "pending": 12,
+      "processing": 18,
+      "sent": 220,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 195.719,
+      "status": "PROCESSING",
+      "total": 250,
+      "pending": 17,
+      "processing": 0,
+      "sent": 233,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 200.75,
+      "status": "PROCESSING",
+      "total": 250,
+      "pending": 17,
+      "processing": 0,
+      "sent": 233,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 205.75,
+      "status": "PROCESSING",
+      "total": 250,
+      "pending": 17,
+      "processing": 0,
+      "sent": 233,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 210.781,
+      "status": "PROCESSING",
+      "total": 250,
+      "pending": 17,
+      "processing": 0,
+      "sent": 233,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 215.781,
+      "status": "PROCESSING",
+      "total": 250,
+      "pending": 17,
+      "processing": 0,
+      "sent": 233,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 220.797,
+      "status": "PROCESSING",
+      "total": 250,
+      "pending": 17,
+      "processing": 0,
+      "sent": 233,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 225.828,
+      "status": "PROCESSING",
+      "total": 250,
+      "pending": 17,
+      "processing": 0,
+      "sent": 233,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 230.86,
+      "status": "PROCESSING",
+      "total": 250,
+      "pending": 17,
+      "processing": 0,
+      "sent": 233,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 235.875,
+      "status": "PROCESSING",
+      "total": 250,
+      "pending": 17,
+      "processing": 0,
+      "sent": 233,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 240.891,
+      "status": "PROCESSING",
+      "total": 250,
+      "pending": 17,
+      "processing": 0,
+      "sent": 233,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 245.906,
+      "status": "PROCESSING",
+      "total": 250,
+      "pending": 17,
+      "processing": 0,
+      "sent": 233,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 250.922,
+      "status": "PROCESSING",
+      "total": 250,
+      "pending": 17,
+      "processing": 0,
+      "sent": 233,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 255.953,
+      "status": "PROCESSING",
+      "total": 250,
+      "pending": 8,
+      "processing": 9,
+      "sent": 233,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 260.969,
+      "status": "PROCESSING",
+      "total": 250,
+      "pending": 8,
+      "processing": 0,
+      "sent": 242,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 265.985,
+      "status": "PROCESSING",
+      "total": 250,
+      "pending": 2,
+      "processing": 1,
+      "sent": 247,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "seconds_after_acceptance": 271.0,
+      "status": "COMPLETED",
+      "total": 250,
+      "pending": 0,
+      "processing": 0,
+      "sent": 250,
+      "failed": 0,
+      "skipped": 0
+    }
+  ],
+  "notes": "Observed client-side timing; rate is successful jobs per elapsed minute, not provider attempts or rolling-window verification. Timeout/interruption does not cancel the campaign."
+}
